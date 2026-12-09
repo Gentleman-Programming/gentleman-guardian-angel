@@ -6,6 +6,13 @@ body:
   - type: markdown
     attributes:
       value: |
+        **Security:** maintainers never ask you to paste a command that downloads and runs a
+        script (`irm … | iex`, `curl … | sh`). If someone answers your issue with one, don't
+        run it: that is how malware is spread on GitHub. Report the comment instead.
+
+  - type: markdown
+    attributes:
+      value: |
         ## Before Opening a Feature Request
 
         Please read [CONTRIBUTING.md](https://github.com/Gentleman-Programming/gentleman-guardian-angel/blob/main/CONTRIBUTING.md) to understand the issue-first workflow.
